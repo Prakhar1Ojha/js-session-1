@@ -1,0 +1,15 @@
+console.log(5 + "2");
+console.log("5" - 2);
+console.log("5" * 2);
+console.log("10" / 2);
+console.log(5 == "5");
+console.log(5 === "5");
+console.log(0 == false);
+console.log(0 === false);
+console.log(null == undefined);
+console.log(null === undefined);
+console.log("" == 0);
+console.log(" " == 0);
+console.log(Boolean("false"));
+console.log(Number("hello"));
+console.log([] == false);
